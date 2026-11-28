@@ -1,0 +1,43 @@
+@import "@fontsource/oswald/500.css";
+@import "@fontsource/oswald/600.css";
+@import "@fontsource-variable/inter";
+@tailwind base; @tailwind components; @tailwind utilities;
+
+@property --c-dom { syntax: "<color>"; inherits: true; initial-value: #080f1e; }
+@property --c-acc { syntax: "<color>"; inherits: true; initial-value: #2438d8; }
+@property --c-dark { syntax: "<color>"; inherits: true; initial-value: #050609; }
+
+:root { --pad: clamp(18px, 4.6vw, 92px); --cardw: calc((100vw - var(--pad) * 2) / 5.4); --ease: cubic-bezier(.22,.8,.2,1); }
+@media (max-width: 1100px) { :root { --cardw: calc((100vw - var(--pad) * 2) / 3.4); } }
+@media (max-width: 640px) { :root { --cardw: calc((100vw - var(--pad) - 14px) / 2.25); } }
+html { background: #050609; } body { background: transparent; } html, body { color: #f5f5f7; font-family: "Inter Variable", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overscroll-behavior-y: none; }
+body { overflow-x: hidden; }
+#root { min-height: 100vh; position: relative; z-index: 1; }
+.atmo { transition: --c-dom 1.3s ease, --c-acc 1.3s ease, --c-dark 1.3s ease; }
+.font-display { letter-spacing: .005em; }
+.title-xl { font-family: Oswald, Impact, sans-serif; font-weight: 600; text-transform: uppercase; line-height: .94; letter-spacing: .004em; text-shadow: 0 2px 30px rgba(0,0,0,.45); }
+.scrollx { overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; scroll-snap-type: x proximity; overscroll-behavior-x: contain; }
+.scrollx::-webkit-scrollbar { display: none; }
+.grain { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); opacity: .06; mix-blend-mode: overlay; }
+.btn { display: inline-flex; align-items: center; gap: .55rem; height: 46px; padding: 0 1.4rem; font-weight: 600; font-size: .95rem; letter-spacing: .01em; border-radius: 12px; transition: transform .25s var(--ease), background-color .25s, color .25s, border-color .25s; }
+.btn:active { transform: scale(.97); }
+.btn-solid { background: #f5f5f7; color: #050609; }
+.btn-solid:hover { background: #fff; }
+.btn-ghost { background: rgba(8,12,22,.42); color: #f5f5f7; border: 1px solid rgba(245,245,247,.28); backdrop-filter: blur(6px); }
+.btn-ghost:hover { background: rgba(245,245,247,.14); border-color: rgba(245,245,247,.55); }
+.chip { display: inline-flex; align-items: center; height: 28px; padding: 0 .7rem; font-size: .78rem; border: 1px solid rgba(245,245,247,.22); border-radius: 2px; color: rgba(245,245,247,.86); white-space: nowrap; }
+.chip[aria-pressed="true"], .chip.on { background: #f5f5f7; color: #050609; border-color: #f5f5f7; }
+:focus-visible { outline: 2px solid #f5f5f7; outline-offset: 3px; border-radius: 12px; }
+.thumb:focus-visible { outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+input[type="range"].rng { -webkit-appearance: none; appearance: none; height: 18px; background: transparent; cursor: pointer; }
+input[type="range"].rng::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(to right, #f5f5f7 var(--v,100%), rgba(245,245,247,.3) var(--v,100%)); border-radius: 2px; }
+input[type="range"].rng::-webkit-slider-thumb { -webkit-appearance: none; width: 11px; height: 11px; margin-top: -4px; border-radius: 50%; background: #f5f5f7; }
+input[type="range"].rng::-moz-range-track { height: 3px; background: rgba(245,245,247,.3); }
+input[type="range"].rng::-moz-range-progress { height: 3px; background: #f5f5f7; }
+input[type="range"].rng::-moz-range-thumb { width: 11px; height: 11px; border: 0; border-radius: 50%; background: #f5f5f7; }
+
+.no-scrollbar{scrollbar-width:none}.no-scrollbar::-webkit-scrollbar{display:none}
+input.vol{-webkit-appearance:none;appearance:none;height:3px;background:rgba(255,255,255,.3);border-radius:3px;cursor:pointer}
+input.vol::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:#fff}
+input.vol::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:#fff}

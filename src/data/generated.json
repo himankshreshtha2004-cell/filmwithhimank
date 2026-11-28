@@ -1,0 +1,258 @@
+{
+ "shiv-shakti": {
+  "duration": 30.05,
+  "w": 1920,
+  "h": 1080,
+  "fps": 60.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 24.0,
+  "contain": false,
+  "palette": {
+   "dom": "#0e111c",
+   "acc": "#dba97c",
+   "dark": "#05060a"
+  },
+  "bytes": 19299224
+ },
+ "karna-arjun": {
+  "duration": 103.12,
+  "w": 1280,
+  "h": 720,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 82.3,
+  "contain": false,
+  "palette": {
+   "dom": "#334052",
+   "acc": "#bc9078",
+   "dark": "#12161c"
+  },
+  "bytes": 17496528
+ },
+ "ananta": {
+  "duration": 33.14,
+  "w": 832,
+  "h": 464,
+  "fps": 37.48,
+  "audio": true,
+  "portrait": false,
+  "coverT": 20.8,
+  "contain": false,
+  "palette": {
+   "dom": "#351e12",
+   "acc": "#ca9967",
+   "dark": "#120a06"
+  },
+  "bytes": 4046414
+ },
+ "two-worlds": {
+  "duration": 54.75,
+  "w": 1024,
+  "h": 576,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 34.4,
+  "contain": false,
+  "palette": {
+   "dom": "#351310",
+   "acc": "#e9c085",
+   "dark": "#120605"
+  },
+  "bytes": 6305803
+ },
+ "the-waterfall": {
+  "duration": 21.37,
+  "w": 1024,
+  "h": 576,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 11.6,
+  "contain": false,
+  "palette": {
+   "dom": "#6f96b1",
+   "acc": "#6f96b1",
+   "dark": "#09090a"
+  },
+  "bytes": 4152094
+ },
+ "chhau": {
+  "duration": 26.13,
+  "w": 832,
+  "h": 464,
+  "fps": 38.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 16.4,
+  "contain": false,
+  "palette": {
+   "dom": "#3e2018",
+   "acc": "#a96544",
+   "dark": "#040304"
+  },
+  "bytes": 4505244
+ },
+ "ice-rink": {
+  "duration": 14.2,
+  "w": 720,
+  "h": 450,
+  "fps": 60.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 5.3,
+  "contain": false,
+  "palette": {
+   "dom": "#1b2a4f",
+   "acc": "#3e74e1",
+   "dark": "#090e1b"
+  },
+  "bytes": 1229531
+ },
+ "the-crumb": {
+  "duration": 10.17,
+  "w": 720,
+  "h": 404,
+  "fps": 60.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 1.2,
+  "contain": false,
+  "palette": {
+   "dom": "#dfa478",
+   "acc": "#dfa478",
+   "dark": "#0d0704"
+  },
+  "bytes": 405996
+ },
+ "indian-museum": {
+  "duration": 215.62,
+  "w": 1920,
+  "h": 1080,
+  "fps": 25.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 80.2,
+  "contain": false,
+  "palette": {
+   "dom": "#bc895b",
+   "acc": "#bc895b",
+   "dark": "#322316"
+  },
+  "bytes": 17809822
+ },
+ "gail-day-2026": {
+  "duration": 24.02,
+  "w": 1080,
+  "h": 1040,
+  "fps": 25.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 6.9,
+  "contain": true,
+  "palette": {
+   "dom": "#1c100f",
+   "acc": "#f2b518",
+   "dark": "#090505"
+  },
+  "bytes": 9466018
+ },
+ "narayanastra": {
+  "duration": 217.12,
+  "w": 2160,
+  "h": 3840,
+  "fps": 25.0,
+  "audio": true,
+  "portrait": true,
+  "coverT": 25.1,
+  "contain": true,
+  "palette": {
+   "dom": "#b7784a",
+   "acc": "#b7784a",
+   "dark": "#2a190e"
+  },
+  "bytes": 17591174
+ },
+ "the-last-butterfly": {
+  "duration": 112.13,
+  "w": 1080,
+  "h": 1882,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": true,
+  "coverT": 108.8,
+  "contain": true,
+  "palette": {
+   "dom": "#2c1e0d",
+   "acc": "#ac7a3e",
+   "dark": "#0f0a04"
+  },
+  "bytes": 17793445
+ },
+ "violet": {
+  "duration": 15.07,
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": true,
+  "coverT": 12.0,
+  "contain": true,
+  "palette": {
+   "dom": "#878586",
+   "acc": "#2d2825",
+   "dark": "#0f0e0d"
+  },
+  "bytes": 18538860
+ },
+ "ardhanari": {
+  "duration": 18.45,
+  "w": 480,
+  "h": 672,
+  "fps": 38.33,
+  "audio": true,
+  "portrait": true,
+  "coverT": 17.9,
+  "contain": true,
+  "palette": {
+   "dom": "#0e0c05",
+   "acc": "#964f2e",
+   "dark": "#050402"
+  },
+  "bytes": 2281793
+ },
+ "the-door": {
+  "duration": 5.03,
+  "w": 720,
+  "h": 1254,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": true,
+  "coverT": 1.4,
+  "contain": true,
+  "palette": {
+   "dom": "#181111",
+   "acc": "#a56f3a",
+   "dark": "#080606"
+  },
+  "bytes": 1494619
+ },
+ "gail-christmas": {
+  "duration": 26.08,
+  "w": 1536,
+  "h": 2688,
+  "fps": 24.0,
+  "audio": false,
+  "portrait": true,
+  "coverT": 9.7,
+  "contain": true,
+  "palette": {
+   "dom": "#0f0d10",
+   "acc": "#6f4734",
+   "dark": "#050405"
+  },
+  "bytes": 15191028
+ }
+}
