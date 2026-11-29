@@ -254,5 +254,181 @@
    "dark": "#050405"
   },
   "bytes": 15191028
+ },
+ "unfinished": {
+  "duration": 47.63,
+  "w": 848,
+  "h": 480,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 8.0,
+  "contain": false,
+  "palette": {
+   "dom": "#080a0f",
+   "acc": "#897162",
+   "dark": "#020305"
+  },
+  "bytes": 4773911
+ },
+ "independence-day-2026": {
+  "duration": 130.22,
+  "w": 848,
+  "h": 478,
+  "fps": 24.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 87.0,
+  "contain": false,
+  "palette": {
+   "dom": "#000104",
+   "acc": "#000104",
+   "dark": "#000000"
+  },
+  "bytes": 17671982
+ },
+ "from-idea-to-film": {
+  "duration": 10.0,
+  "w": 1024,
+  "h": 576,
+  "fps": 24.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 4.4,
+  "contain": false,
+  "palette": {
+   "dom": "#6a5e4f",
+   "acc": "#b2a087",
+   "dark": "#110f0d"
+  },
+  "bytes": 1616486
+ },
+ "room-307": {
+  "duration": 10.0,
+  "w": 1024,
+  "h": 576,
+  "fps": 24.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 2.0,
+  "contain": false,
+  "palette": {
+   "dom": "#05262c",
+   "acc": "#05262c",
+   "dark": "#020d0f"
+  },
+  "bytes": 1430529
+ },
+ "eclat-de-fruit": {
+  "duration": 60.35,
+  "w": 848,
+  "h": 480,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 41.0,
+  "contain": false,
+  "palette": {
+   "dom": "#eee0d5",
+   "acc": "#aa7950",
+   "dark": "#110b06"
+  },
+  "bytes": 7256068
+ },
+ "aurora-smart-glasses": {
+  "duration": 10.0,
+  "w": 1024,
+  "h": 576,
+  "fps": 24.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 2.0,
+  "contain": false,
+  "palette": {
+   "dom": "#081117",
+   "acc": "#218299",
+   "dark": "#020608"
+  },
+  "bytes": 1572982
+ },
+ "818-tequila": {
+  "duration": 10.0,
+  "w": 1024,
+  "h": 576,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": false,
+  "coverT": 2.0,
+  "contain": false,
+  "palette": {
+   "dom": "#291d0c",
+   "acc": "#ceb492",
+   "dark": "#0e0a04"
+  },
+  "bytes": 1757689
+ },
+ "aloe-skincare": {
+  "duration": 8.14,
+  "w": 480,
+  "h": 800,
+  "fps": 37.7,
+  "audio": true,
+  "portrait": true,
+  "coverT": 7.0,
+  "contain": true,
+  "palette": {
+   "dom": "#739883",
+   "acc": "#4b7558",
+   "dark": "#09140c"
+  },
+  "bytes": 1488234
+ },
+ "fanta-orange": {
+  "duration": 8.01,
+  "w": 480,
+  "h": 592,
+  "fps": 60.07,
+  "audio": true,
+  "portrait": true,
+  "coverT": 5.5,
+  "contain": true,
+  "palette": {
+   "dom": "#7e7e88",
+   "acc": "#e47411",
+   "dark": "#161315"
+  },
+  "bytes": 1402307
+ },
+ "lip-gloss": {
+  "duration": 12.06,
+  "w": 480,
+  "h": 784,
+  "fps": 40.53,
+  "audio": true,
+  "portrait": true,
+  "coverT": 2.2,
+  "contain": true,
+  "palette": {
+   "dom": "#fcc5d3",
+   "acc": "#773643",
+   "dark": "#291317"
+  },
+  "bytes": 2029779
+ },
+ "aura-headphones": {
+  "duration": 15.03,
+  "w": 576,
+  "h": 1024,
+  "fps": 30.0,
+  "audio": true,
+  "portrait": true,
+  "coverT": 5.0,
+  "contain": true,
+  "palette": {
+   "dom": "#1f446b",
+   "acc": "#1f446b",
+   "dark": "#010409"
+  },
+  "bytes": 2421744
  }
 }

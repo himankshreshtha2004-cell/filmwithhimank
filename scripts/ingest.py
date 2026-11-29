@@ -36,14 +36,31 @@ SOURCES = {
  "ardhanari":     (PF+"ardhanari/film.mp4", PF+"ardhanari/poster.webp", (.5,.35)),
  "the-door":      (PF+"the-door/film.mp4", PF+"the-door/poster.webp", (.5,.45)),
  "gail-christmas":(U+"gail_.mp4", PF+"gail-christmas/poster.webp", (.5,.5)),
+ # ---- batch 3 (29 Nov 2026): 4 films + 7 advertisements ----
+ "unfinished":          (U+"016dfd86-WhatsApp_Video_2026-11-29_at_12.35.18_AM.mp4", None, (.35,.45)),
+ "independence-day-2026":(U+"1d401a65-WhatsApp_Video_2026-11-29_at_1.35.20_AM.mp4", None, (.5,.5)),
+ "from-idea-to-film":   (U+"c6805d31-WhatsApp_Video_2026-11-29_at_12.40.49_AM.mp4", None, (.5,.5)),
+ "room-307":            (U+"fb7192b1-WhatsApp_Video_2026-11-29_at_12.35.28_AM.mp4", None, (.6,.5)),
+ "eclat-de-fruit":      (U+"28a969bb-WhatsApp_Video_2026-11-29_at_12.46.23_AM.mp4", None, (.5,.5)),
+ "aurora-smart-glasses":(U+"60330952-WhatsApp_Video_2026-11-29_at_12.40.41_AM.mp4", None, (.5,.5)),
+ "818-tequila":         (U+"fb9d0a04-WhatsApp_Video_2026-11-29_at_12.45.21_AM.mp4", None, (.5,.5)),
+ "aloe-skincare":       (U+"07f659fd-WhatsApp_Video_2026-11-29_at_12.40.54_AM.mp4", None, (.5,.5)),
+ "fanta-orange":        (U+"685a7ba4-WhatsApp_Video_2026-11-29_at_12.35.13_AM.mp4", None, (.5,.5)),
+ "lip-gloss":           (U+"75f978b2-WhatsApp_Video_2026-11-29_at_12.41.21_AM.mp4", None, (.5,.5)),
+ "aura-headphones":     (U+"94d8da9a-WhatsApp_Video_2026-11-29_at_12.45.42_AM.mp4", None, (.5,.5)),
 }
 # Hand-picked per film (seconds):  cover = thumbnail frame, start = where the 1080p background loop begins (its first frame is also bg.webp)
 COVERS = {
  "shiv-shakti":(24.0,20.0), "karna-arjun":(82.3,82.3), "ananta":(20.8,20.8), "two-worlds":(34.4,34.4), "the-waterfall":(11.6,11.6),
  "chhau":(16.4,16.4), "ice-rink":(5.3,5.3), "the-crumb":(1.2,1.2), "indian-museum":(80.2,80.2), "gail-day-2026":(6.9,6.9),
  "narayanastra":(25.1,25.1), "the-last-butterfly":(108.8,106.1), "violet":(12.0,10.2), "ardhanari":(17.9,12.0), "the-door":(1.4,0.2), "gail-christmas":(9.7,7.5),
+ "unfinished":(8.0,8.0), "independence-day-2026":(87.0,84.5), "from-idea-to-film":(4.4,2.0), "room-307":(2.0,0.0),
+ "eclat-de-fruit":(41.0,37.5), "aurora-smart-glasses":(2.0,0.4), "818-tequila":(2.0,0.8), "aloe-skincare":(7.0,2.0),
+ "fanta-orange":(5.5,1.5), "lip-gloss":(2.2,0.0), "aura-headphones":(5.0,1.0),
 }
 BGLEN = 6.0
+# sharper still supplied by the user for a frame: slug -> (image, time in video)
+STILLS = {"room-307": ("/mnt/user-data/uploads/ed92052a-image.jpg", 2.0), "unfinished": ("/mnt/user-data/uploads/2b46ee45-image.jpg", 8.0)}
 LENS = {"shiv-shakti":5.0}   # per-film loop length (s) where a longer loop would run into a white flash / cut
 def sh(*a): subprocess.run(["ffmpeg","-v","error","-y",*a],check=True)
 def probe(p):
@@ -101,6 +118,7 @@ def bars(P):
     if len(ys)==0 or len(xs)==0: return (0,0,W,H)
     y0,y1,x0,x1=int(ys[0]),int(ys[-1])+1,int(xs[0]),int(xs[-1])+1
     if ((y0<20 and H-y1<20) and (x0<20 and W-x1<20)): return (0,0,W,H)
+    if (x1-x0)*(y1-y0) < 0.75*W*H: return (0,0,W,H)   # a dark frame, not real bars: never crop to a small box
     return (x0&~1,y0&~1,(x1-x0)&~1,(y1-y0)&~1)
 def make_preview(src,dst,t0,dur,contain,length=BGLEN,box=None):
     """Full-HD background loop: 1920x1080 (16:9 crop) or 1080-high for tall/square films. Muted, high quality, faststart."""
@@ -113,7 +131,8 @@ def make_hover(src,dst,t0,dur,contain,box=None):
     pre=f"crop={box[2]}:{box[3]}:{box[0]}:{box[1]}," if box else ""
     vf=pre+("scale=-2:640" if contain else "crop='min(iw,ih*16/9)':'min(ih,iw*9/16)',scale=640:360:flags=lanczos")
     sh("-ss",f"{t0:.2f}","-t",f"{L:.2f}","-i",src,"-an","-vf",vf+",format=yuv420p","-c:v","libx264","-preset","medium","-crf","27","-movflags","+faststart",dst)
-def grab(src,t):
+def grab(src,t,slug=None):
+    if slug in STILLS and abs(STILLS[slug][1]-t)<0.15: return Image.open(STILLS[slug][0]).convert("RGB")
     out="/tmp/_g.png"; sh("-ss",f"{t:.3f}","-i",src,"-frames:v","1","-compression_level","1",out); return Image.open(out).convert("RGB")
 
 def main(only):
@@ -134,10 +153,10 @@ def main(only):
             if contain: B=B.resize((int(1280*B.width/B.height),1280),Image.LANCZOS) if B.height>1280 else B
             else: B=B.resize((1920,int(1920*B.height/B.width)),Image.LANCZOS) if B.width>1920 else B
             return B.filter(ImageFilter.UnsharpMask(1.2,60,2))
-        G0=grab(hq,st); box=bars(G0)
+        G0=grab(hq,st,slug); box=bars(G0)
         cr=lambda P: P.crop((box[0],box[1],box[0]+box[2],box[1]+box[3])) if box!=(0,0,P.width,P.height) else P
         if box!=(0,0,G0.width,G0.height): print("  bars cropped",box,flush=True)
-        BG=clean(cr(G0)); TH=clean(cr(grab(hq,ct))) if abs(ct-st)>.05 else BG
+        BG=clean(cr(G0)); TH=clean(cr(grab(hq,ct,slug))) if abs(ct-st)>.05 else BG
         bg=crop_to(BG,16/9,.5,.5) if not contain else BG
         bg.save(f"{out}/bg.webp",quality=88,method=6)
         T=crop_to(TH,9/16 if portrait else 16/9,fx,fy); T=T.resize((360,640) if portrait else (720,405),Image.LANCZOS); T.save(f"{out}/thumb.webp",quality=84,method=6)

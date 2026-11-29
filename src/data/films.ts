@@ -57,7 +57,8 @@ export const COLLECTIONS: Collection[] = [
   { id: "shorts", title: "AI Short Films", blurb: "Small stories told in a single breath." },
   { id: "commissioned", title: "Commissions & Immersive Work", blurb: "Films made for weddings, museums and façades." },
   { id: "vertical", title: "Vertical Films & Reels", blurb: "Made for the tall screen." },
-  { id: "ads", title: "Advertisements", blurb: "Commercial films and ads." },
+  { id: "ads", title: "Advertisements", blurb: "Commercial films and product ads." },
+  { id: "ads-vertical", title: "Vertical Advertisements", blurb: "Product ads made for the tall screen." },
 ];
 
 const ME = [{ role: "Created by", name: "Himank" }];
@@ -96,6 +97,30 @@ export const FILM_INPUT: FilmInput[] = [
     description: "A man opens a glowing door in a quiet garage and is pulled through it, falling through shattered glass and a thousand other worlds.", draft: true, credits: ME },
   { id: "gail-christmas", title: "GAIL Tower — Christmas", collection: "vertical", genre: ["Projection", "Festive", "Brand film"], type: "Projection film", project: "Commissions",
     description: "Christmas visuals for a tower façade: snowfall, a lit tree, Santa's sleigh and a gift that opens into “Merry Christmas”.", draft: true, credits: ME },
+
+  /* ---- added 29 Nov 2026 ---- */
+  { id: "unfinished", title: "Unfinished", year: 2026, released: "2026-11-29", collection: "shorts", genre: ["Romance", "Drama", "Campus"], type: "AI short film", project: "Original Shorts",
+    description: "Aisha and Raghav pass as strangers on a rain-soaked campus, then share coffee, a lakeside sunset and one last night under an umbrella — a story that ends but stays.", draft: true, credits: ME },
+  { id: "room-307", title: "Room 307", year: 2026, released: "2026-11-29", collection: "shorts", genre: ["Mystery", "Thriller", "Atmospheric"], type: "AI short film · trailer", project: "Original Shorts",
+    description: "A woman with a recorder follows a brass key to an old hotel in the mist — some rooms keep secrets; this one keeps memories.", draft: true, credits: ME },
+  { id: "from-idea-to-film", title: "From Idea to Film", year: 2026, released: "2026-11-29", collection: "shorts", genre: ["Behind the scenes", "Creative process", "AI"], type: "AI short film", project: "Original Shorts",
+    description: "A line of text becomes a sketch, then a cliff-top world, then an edit — the journey from idea to film, created with human creativity and AI.", draft: true, credits: ME },
+  { id: "independence-day-2026", title: "Happy 80th Independence Day", year: 2026, released: "2026-11-29", collection: "shorts", genre: ["Patriotic", "Tribute", "Projection"], type: "AI tribute film", project: "Original Shorts",
+    description: "A boy draws the nation he dreams of; he wakes to the Red Fort alight with colour — a salute to the spirit of those who build India every day.", draft: true, credits: ME },
+  { id: "eclat-de-fruit", title: "Éclat de Fruit", year: 2026, released: "2026-11-29", collection: "ads", genre: ["Perfume", "Product film", "Summer"], type: "AI advertisement", project: "Advertisements",
+    description: "A perfume bottle on a sea-washed rock at sunset, with citrus, berry and jasmine splashes — “Summer, bottled forever.”", draft: true, credits: ME },
+  { id: "aurora-smart-glasses", title: "Aurora — Smart Glasses", year: 2026, released: "2026-11-29", collection: "ads", genre: ["Tech", "Product film", "Wearables"], type: "AI advertisement", project: "Advertisements",
+    description: "Smart glasses emerge from smoke and light, then a city skyline fills with data — Aurora, by Ethereal Labs.", draft: true, credits: ME },
+  { id: "818-tequila", title: "818 Tequila Blanco", year: 2026, released: "2026-11-29", collection: "ads", genre: ["Beverage", "Lifestyle", "Summer"], type: "AI advertisement", project: "Advertisements",
+    description: "Lime, salt and a poolside margarita — “Elevate your summer. 100% agave, 100% vibe.”", draft: true, credits: ME },
+  { id: "aloe-skincare", title: "Aloe & Cucumber Skincare", year: 2026, released: "2026-11-29", collection: "ads-vertical", genre: ["Skincare", "Product film", "Vertical"], type: "AI advertisement", project: "Advertisements",
+    description: "Aloe, cucumber and water splash around a green glass bottle in a vertical product film.", draft: true, credits: ME },
+  { id: "fanta-orange", title: "Fanta — Added Orange", year: 2026, released: "2026-11-29", collection: "ads-vertical", genre: ["Beverage", "Product film", "Vertical"], type: "AI advertisement", project: "Advertisements",
+    description: "A condensation-beaded can, fizz and orange swirls burst across the frame in a vertical spot.", draft: true, credits: ME },
+  { id: "lip-gloss", title: "Lip Gloss", year: 2026, released: "2026-11-29", collection: "ads-vertical", genre: ["Beauty", "Product film", "Vertical"], type: "AI advertisement", project: "Advertisements",
+    description: "A glossy pink product film — a lotus-shaped reveal, melting gloss and glitter in a vertical format.", draft: true, credits: ME },
+  { id: "aura-headphones", title: "Aura — Headphones", year: 2026, released: "2026-11-29", collection: "ads-vertical", genre: ["Audio", "Product film", "Vertical"], type: "AI advertisement", project: "Advertisements",
+    description: "A woman in a loud city finds her frequency — “The world never became quieter. You simply found your frequency.”", draft: true, credits: ME },
 ];
 
 /* ---------------- derived (you normally don't touch this) ---------------- */
